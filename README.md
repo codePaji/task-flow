@@ -36,3 +36,5 @@ Application available at http://localhost:5173.
 ## License
 
 MIT License
+
+<!-- State architecture -->
