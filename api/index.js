@@ -3,3 +3,5 @@ import express from 'express'; import cors from 'cors'; import db from './db.js'
 // Validate status
 
 // CORS handling
+
+// 404 response
