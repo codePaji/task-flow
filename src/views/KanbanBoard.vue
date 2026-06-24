@@ -3,3 +3,5 @@
 <!-- Drop handler -->
 
 <!-- Urgent badge -->
+
+<!-- Empty state -->
